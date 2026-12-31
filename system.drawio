@@ -1,0 +1,91 @@
+<mxfile host="65bd71144e">
+    <diagram id="PCM3i-jr-ECg3lGzndjU" name="ページ-1">
+        <mxGraphModel dx="880" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-21" parent="1" style="fillColor=none;strokeColor=#5A6C86;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#5A6C86;whiteSpace=wrap;html=1;" value="レジストラ" vertex="1">
+                    <mxGeometry height="100" width="220" x="10" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-1" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="VPC" vertex="1">
+                    <mxGeometry height="270" width="470" x="322.6" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-5" parent="-8JOBRQf3u_Iwe8-vC_i-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public subnet" vertex="1">
+                    <mxGeometry height="250" width="360" x="70" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-6" parent="-8JOBRQf3u_Iwe8-vC_i-5" style="fillColor=none;strokeColor=#DD3522;verticalAlign=top;fontStyle=0;fontColor=#DD3522;whiteSpace=wrap;html=1;" value="EC2　独自ネームサーバ" vertex="1">
+                    <mxGeometry height="210" width="330" x="20" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-13" parent="-8JOBRQf3u_Iwe8-vC_i-5" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="47.5" width="47.5" x="37.400000000000006" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-34" parent="-8JOBRQf3u_Iwe8-vC_i-5" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="NSレコード" vertex="1">
+                    <mxGeometry height="52" width="200" x="107.39999999999998" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-35" parent="-8JOBRQf3u_Iwe8-vC_i-34" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="example.com&amp;nbsp; &amp;nbsp; &amp;nbsp; ns1.example.com" vertex="1">
+                    <mxGeometry height="26" width="200" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-36" parent="-8JOBRQf3u_Iwe8-vC_i-5" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="Aレコード" vertex="1">
+                    <mxGeometry height="52" width="200" x="107.39999999999998" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-37" parent="-8JOBRQf3u_Iwe8-vC_i-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="ns1.example.com&amp;nbsp; &amp;nbsp; &amp;nbsp;203.0.113.10" vertex="1">
+                    <mxGeometry height="26" width="200" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-38" parent="-8JOBRQf3u_Iwe8-vC_i-5" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="Aレコード" vertex="1">
+                    <mxGeometry height="52" width="200" x="107.39999999999998" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-39" parent="-8JOBRQf3u_Iwe8-vC_i-38" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="app.example.com&amp;nbsp; &amp;nbsp; &amp;nbsp;198.51.100.10" vertex="1">
+                    <mxGeometry height="26" width="200" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-16" parent="-8JOBRQf3u_Iwe8-vC_i-1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet_gateway;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="47.5" width="47.5" x="-20" y="93.75" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-2" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="VPC" vertex="1">
+                    <mxGeometry height="210" width="470" x="322.6" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-7" parent="-8JOBRQf3u_Iwe8-vC_i-2" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public subnet" vertex="1">
+                    <mxGeometry height="185" width="360" x="70" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-11" parent="-8JOBRQf3u_Iwe8-vC_i-7" style="fillColor=none;strokeColor=#DD3522;verticalAlign=top;fontStyle=0;fontColor=#DD3522;whiteSpace=wrap;html=1;" value="EC2　WEBアプリケーション" vertex="1">
+                    <mxGeometry height="140" width="330" x="22.5" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-14" parent="-8JOBRQf3u_Iwe8-vC_i-7" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="47.5" width="47.5" x="47.4" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-17" parent="-8JOBRQf3u_Iwe8-vC_i-2" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet_gateway;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="47.5" width="47.5" x="-20" y="103.75" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-18" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="23.38" width="38" x="250" y="122.43" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-19" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="23.38" width="38" x="250" y="425.81" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-22" parent="1" style="fillColor=none;strokeColor=#5A6C86;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#5A6C86;whiteSpace=wrap;html=1;" value="&lt;div&gt;上位&lt;/div&gt;レジストリ" vertex="1">
+                    <mxGeometry height="165" width="220" x="10" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-25" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="NSレコード" vertex="1">
+                    <mxGeometry height="52" width="200" x="20" y="77.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-26" parent="-8JOBRQf3u_Iwe8-vC_i-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="example.com&amp;nbsp; &amp;nbsp; &amp;nbsp; ns1.example.com" vertex="1">
+                    <mxGeometry height="26" width="200" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-31" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="Aレコード" vertex="1">
+                    <mxGeometry height="52" width="200" x="20" y="145.81" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-32" parent="-8JOBRQf3u_Iwe8-vC_i-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="ns1.example.com&amp;nbsp; &amp;nbsp; &amp;nbsp;203.0.113.10" vertex="1">
+                    <mxGeometry height="26" width="200" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=center;rounded=0;" value="・ドメインの契約管理&lt;div&gt;・Whois情報の管理、公開代行&lt;/div&gt;&lt;div&gt;・レジストリへの登録窓口&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="180" x="20" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-42" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="アプリ利用者" vertex="1">
+                    <mxGeometry height="66.75" width="32.5" x="30" y="402.88" as="geometry"/>
+                </mxCell>
+                <mxCell id="-8JOBRQf3u_Iwe8-vC_i-43" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/vista_terminal.svg;points=[[0.121,0,0],[0.577,1,0],[0.008,0.5,0],[0.993,0.5,0],[0.992,0.31,0],[0.992,0.89,0],[0.177,0.892,0],[0.004,0.04,0]];labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="32.5" x="93.75" y="413.75" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
